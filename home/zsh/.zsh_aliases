@@ -15,6 +15,7 @@ alias l='eza --icons=auto'
 alias la='eza -a --icons=auto'
 alias ll='eza -l --icons=auto'
 alias lla='eza -a -l --icons=auto'
+alias llt='eza -a -l -s modified -r --icons=auto'
 
 # Git
 alias g='git'
