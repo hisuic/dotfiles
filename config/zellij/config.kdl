@@ -381,3 +381,4 @@ theme "pale-purple"
 // Default: false
 //
 // disable_session_metadata true
+show_startup_tips false
